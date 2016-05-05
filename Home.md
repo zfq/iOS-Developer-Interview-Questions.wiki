@@ -10,7 +10,7 @@
 
 * 如何访问并修改一个类的私有属性？
 
-使用KVO objectForKey来访问，用setObject ForKey来设置
+使用KVC objectForKey来访问，用setObject ForKey来设置
 
 * iOS Extension 是什么？能列举几个常用的 Extension 么？
 
