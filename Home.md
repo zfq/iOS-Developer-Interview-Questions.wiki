@@ -31,3 +31,4 @@
 * iOS 的签名机制大概是怎样的？
   * 首先，你的证书（开发或发布证书）里面存放的是私钥，而进行代码签名需要的正是私钥，关于查看私钥很简单，点开证书左边的右三角，会展开出一条信息。如下图示：
     
+![证书示意图](https://github.com/zfq/iOS-Developer-Interview-Questions/blob/master/imgs/codesign.png)
