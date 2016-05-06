@@ -15,3 +15,9 @@
 * iOS Extension 是什么？能列举几个常用的 Extension 么？
 
 就是通知中心插件 显示在通知页面的 ，参见[这篇篇文章](https://onevcat.com/2014/08/notification-today-widget/)
+
+* 如何把一个包含自定义对象的数组序列化到磁盘？
+
+```Objective-C
+[NSKeyedArchiver archiveRootObject:myObj toFile:[NSString myObjFilePath]];
+```
