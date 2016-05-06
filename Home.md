@@ -14,3 +14,4 @@
 
 * iOS Extension 是什么？能列举几个常用的 Extension 么？
 
+就是通知中心插件 显示在通知页面的 ，参见[这篇篇文章](https://onevcat.com/2014/08/notification-today-widget/)
