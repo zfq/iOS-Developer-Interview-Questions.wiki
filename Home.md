@@ -47,3 +47,25 @@
 	无论是fetch或remote-notification后台执行模型，在适当的时机，都有可能被启动或者从休眠（suspended）状态转移到后台状态。就拿fetch后台模型来说，系统会根据当前可用的信息来来决定启动或者唤醒程序的最佳时机。例如，当网络条件不错，或者设备已经被唤醒的时候，会启动或唤醒程序以执行程序的fetch后台操作。再来看看remote-notification后台执行模型——当有一条新的推送通知到达设备时（在通知用户之前），程序可以先去下载新的消息内容，当内容都准备好之后，就可以通知用户了——可见，对于remote-notification后台执行模型，可以让用户把注意力都集中在内容上，这也符合本文开头提到的iOS7设计重心。
 	在程序中，处理后台下载数据时，应用使用NSURLSession类。这个类对已有的NSURLConnection类进行了改进——针对初始化和处理NSURLRequest对象，提供了一个简单的、基于任务的接口。单个NSURLSession对象可以初始化多个下载和上传任务，并且通过它的delegate，可以处理来此服务器的任意身份认证请求。
 	关于多任务的更多内容，在随后的博文中，笔者会进行详细的介绍，读者也可以查阅iOS App Programming Guide中的“App States and Multitasking”。
+
+* Objective-C 的 class 是如何实现的？Selector 是如何被转化为 C 语言的函数调用的？
+	``` C
+	struct objc_class {
+	    Class isa  OBJC_ISA_AVAILABILITY;
+
+	#if !__OBJC2__
+	    Class super_class                                        OBJC2_UNAVAILABLE;
+	    const char *name                                         OBJC2_UNAVAILABLE;
+	    long version                                             OBJC2_UNAVAILABLE
+	    long info                                                OBJC2_UNAVAILABLE;
+	    long instance_size                                       OBJC2_UNAVAILABLE;
+	    struct objc_ivar_list *ivars                             OBJC2_UNAVAILABLE;
+	    struct objc_method_list **methodLists                    OBJC2_UNAVAILABLE;
+	    struct objc_cache *cache                                 OBJC2_UNAVAILABLE;
+	    struct objc_protocol_list *protocols                     OBJC2_UNAVAILABLE;
+	#endif
+
+	} OBJC2_UNAVAILABLE;
+	/* Use `Class` instead of `struct objc_class *` */
+	```
+  
