@@ -65,5 +65,19 @@
 	} OBJC2_UNAVAILABLE;
 	/* Use `Class` instead of `struct objc_class *` */
 	```
+	
+	Selector的定义如下：
+	
+	```C
+	typedef struct objc_selector *SEL;
+	```
+	
+	但苹果并没有给出objc_selector的具体结构。但最终会转换为对objc_msgSend的调用
+	
+	```Objective-C
+	id objc_msgSend(id self, SEL op, ...)
+	```
+	
+	
   
   
