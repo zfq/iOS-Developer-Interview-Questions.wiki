@@ -38,6 +38,7 @@
 	* 在程序中，处理后台下载数据时，应用使用NSURLSession类。这个类对已有的NSURLConnection类进行了改进——针对初始化和处理NSURLRequest对象，提供了一个简单的、基于任务的接口。单个NSURLSession对象可以初始化多个下载和上传任务，并且通过它的delegate，可以处理来此服务器的任意身份认证请求。
 
 * Objective-C 的 class 是如何实现的？Selector 是如何被转化为 C 语言的函数调用的？
+	
 	class的定义如下：
 	
 	``` C
