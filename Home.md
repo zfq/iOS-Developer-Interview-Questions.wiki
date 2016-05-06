@@ -11,11 +11,16 @@
   就是通知中心插件 显示在通知页面的 ，参见[这篇篇文章](https://onevcat.com/2014/08/notification-today-widget/)
 
 * 如何把一个包含自定义对象的数组序列化到磁盘？
-
+	
+	* 固化方式
+	
    ```Objective-C
    [NSKeyedArchiver archiveRootObject:myObj toFile:[NSString myObjFilePath]];
    ```
-
+	
+	* core data
+	
+	* sqlite
 * iOS 的沙盒目录结构是怎样的？ App Bundle 里面都有什么？
  * App文件夹包括：MyApp.app、Documents文件夹、tmp文件夹、Library文件夹。
  * 我们可以将应用程序的数据文件保存在该Documents目录下。不过这些数据类型仅限于不可再生的数据，可再生的数据文件应该存放在Library/Cache目录下。
