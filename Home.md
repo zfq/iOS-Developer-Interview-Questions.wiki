@@ -78,6 +78,8 @@
 	id objc_msgSend(id self, SEL op, ...)
 	```
 	
+* UIScrollView 大概是如何实现的，它是如何捕捉、响应手势的？
 	
+	* [参考这篇博客](http://blog.csdn.net/likendsl/article/details/7592867)
   
   
